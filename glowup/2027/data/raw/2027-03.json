@@ -208,7 +208,7 @@
         "num": "04",
         "h": "look first.",
         "p": [
-          "the public demo shows every page before you decide."
+          "the public demo shows the structure before you decide."
         ]
       },
       {
@@ -539,14 +539,14 @@
       {
         "type": "hook",
         "text": "the waited pile <em>needs a place</em> to wait.",
-        "sub": "how FOCUS+ Core keeps parked tasks out of today."
+        "sub": "where the waited pile goes, and how FOCUS+ Core holds the week."
       },
       {
         "type": "body",
         "num": "01",
-        "h": "a place for each pile.",
+        "h": "a structure for the week.",
         "p": [
-          "14 pages and 6 databases, built in Notion. parked work has a home that isn't today."
+          "14 pages and 6 databases, built in Notion. the waited pile goes on a dated list, not on today's."
         ]
       },
       {
@@ -554,7 +554,7 @@
         "num": "02",
         "h": "a lighter protocol, one click away.",
         "p": [
-          "if the waited pile is long, switch to the low-energy fallback."
+          "if the week runs low, switch to the low-energy fallback."
         ]
       },
       {
@@ -569,7 +569,7 @@
         "shared": "cta-core"
       }
     ],
-    "caption": "the waited pile needs somewhere to wait that isn't today's list.\n\nFOCUS+ Core is 14 pages and 6 databases in Notion, with 4 phase protocols and a low-energy fallback for each. when the waited pile is long, switch protocols in one click. you can walk through every page in the public demo first.\n\nFOCUS+ Core is our own product.\n\nsee the public demo before you decide: focus-plus.space (link in bio).\n\n#notiontemplate #notionsetup #weeklyreview #focusprotocol",
+    "caption": "the waited pile needs somewhere to wait that isn't today's list.\n\nFOCUS+ Core is 14 pages and 6 databases in Notion, with 4 phase protocols and a low-energy fallback for each. the waited pile goes on a dated list. when the week runs low, switch to the fallback in one click. you can look through the structure in the public demo first.\n\nFOCUS+ Core is our own product.\n\nsee the public demo before you decide: focus-plus.space (link in bio).\n\n#notiontemplate #notionsetup #weeklyreview #focusprotocol",
     "cta": "demo"
   },
   {
@@ -1150,7 +1150,7 @@
         "shared": "cta-reset"
       }
     ],
-    "caption": "set up the ten-minute review once and sunday is just filling in.\n\none page, four headings: looked back, sorted, chose, first step. copy it twelve times for the quarter. keep a kitchen timer with the stack, because the phone opens the phone. stop at ten minutes, even mid-sentence.\n\nfree 7-day cycle reset: focus-plus.space (link in bio). by email, no card.\n\n#weeklyreview #weeklyplanning #focusprotocol #adhdwomen",
+    "caption": "set up the ten-minute review once and sunday is just filling in.\n\none page, four headings: looked back, sorted, chose, first step. copy it twelve times for the quarter. keep a kitchen timer with the stack, because a phone pulls you into the phone. stop at ten minutes, even mid-sentence.\n\nfree 7-day cycle reset: focus-plus.space (link in bio). by email, no card.\n\n#weeklyreview #weeklyplanning #focusprotocol #adhdwomen",
     "cta": "reset"
   },
   {
@@ -1270,7 +1270,7 @@
         "num": "03",
         "h": "change it in one click.",
         "p": [
-          "switch protocols at the end of the review, not mid-week."
+          "switch at the end of the review, or mid-week if it drops."
         ]
       },
       {
@@ -1474,7 +1474,7 @@
       {
         "type": "hook",
         "text": "a quarterly review <em>in four steps.</em>",
-        "sub": "done once, at the end of march, in under an hour."
+        "sub": "done once, at the end of march."
       },
       {
         "type": "body",
@@ -1489,7 +1489,7 @@
         "num": "02",
         "h": "count the anchors that happened.",
         "p": [
-          "a tally, not a grade. it shows your actual capacity."
+          "a tally, not a grade. it shows what your weeks held."
         ]
       },
       {
